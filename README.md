@@ -4,7 +4,8 @@
 
 <p align="center">
   <strong>Full-stack developer from Portugal</strong><br>
-  I build web apps with .NET and React. At home, I teach AI to play games.
+  I build web apps with .NET and React. At home, I teach AI to play games.<br>
+  I enjoy contributing to open&nbsp;source&nbsp;projects.
 </p>
 
 ## Selected projects
@@ -12,19 +13,12 @@
 <p>
   <picture>
     <source media="(max-width: 699px)" srcset="./assets/stars.svg">
-    <img align="right" src="./assets/desk.svg" width="34%" alt="">
+    <img align="right" src="./assets/desk.svg" width="24%" alt="">
   </picture>
   <img align="left" src="./assets/squishdb.svg" width="72" height="82" alt="">
   <strong><a href="https://github.com/F1nnD3v/squishdb">SquishDB</a></strong><br>
   An embedded SQL database in&nbsp;Rust.<br>
   <sub><a href="https://f1nnd3v.github.io/squishdb/">Documentation</a> &nbsp;·&nbsp; <a href="https://github.com/F1nnD3v/squishdb#benchmarks">Benchmarks</a></sub>
-</p>
-
-<p>
-  <img align="left" src="./assets/cairn.svg" width="72" height="82" alt="">
-  <strong><a href="https://github.com/F1nnD3v/Cairn">Cairn</a></strong><br>
-  My Linux desktop on Fedora&nbsp;Kinoite.<br>
-  <sub><a href="https://github.com/F1nnD3v/Cairn/blob/main/docs/brand.md">Design</a> &nbsp;·&nbsp; <a href="https://github.com/F1nnD3v/Cairn/blob/main/docs/install-virtualbox.md">Try it in VirtualBox</a></sub>
 </p>
 
 <p>
