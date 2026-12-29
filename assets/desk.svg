@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="240" viewBox="0 0 128 120" shape-rendering="crispEdges">
+  <title>After hours</title>
+  <desc>A seal-point Siamese cat dozes on a PC beside a window overlooking the city at night.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#23224e"/>
+      <stop offset=".34" stop-color="#604e9f"/>
+      <stop offset=".64" stop-color="#c168a1"/>
+      <stop offset="1" stop-color="#ffab70"/>
+    </linearGradient>
+    <linearGradient id="glow" x2=".8" y2="1">
+      <stop stop-color="#47366d"/>
+      <stop offset="1" stop-color="#1b193b"/>
+    </linearGradient>
+    <g id="fan">
+      <path fill="#17112f" d="M-3-7h6v1h2v1h1v2h1v6H6v2H5v1H3v1h-6V6h-2V5h-1V3h-1v-6h1v-2h1v-1h2z"/>
+      <path fill="#c079c2" d="M-2-5h4v1h2v2h1v4H4v2H2v1h-4V4h-2V2h-1v-4h1v-2h2z"/>
+      <path fill="#ffb098" d="M-5-1h2v2h-2zM-4-3h1v2h-1zM-3-4h2v2h-2zM-2-5h4v1h-4zM1 3h2v1H1z"/>
+      <path fill="#38285b" d="M-1-3h2v1h1v1h1v2H2v1H1v1h-2V2h-1V1h-1v-2h1v-1h1z"/>
+      <path fill="#8f6ea7" d="M-1-1h2v2h-2z"/>
+    </g>
+    <g id="star" fill="#ffe1a3"><path d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/></g>
+    <g id="key"><path fill="#4a3158" d="M0 0h3v2H0z"/><path fill="#efb2ab" d="M0 0h3v1H0z"/></g>
+    <g id="keys">
+      <use href="#key"/><use href="#key" x="4"/><use href="#key" x="8"/><use href="#key" x="12"/><use href="#key" x="16"/><use href="#key" x="20"/><use href="#key" x="24"/><use href="#key" x="28"/>
+    </g>
+  </defs>
+  <!-- The last light over the rooftops -->
+  <path fill="#281a3c" d="M29 5h76v68h3v4H26v-4h3z"/>
+  <path fill="#684168" d="M30 6h74v67H30z"/>
+  <path fill="url(#sky)" d="M33 9h68v61H33z"/>
+  <path fill="#f3b4b2" d="M33 8h68v1H33zM32 9h1v61h-1z"/>
+  <path fill="#ae70b0" d="M33 38h9v-1h5v-1h6v2h8v1H33zM74 32h7v-1h8v1h6v1H74z"/>
+  <path fill="#f69da1" d="M33 45h10v-1h10v1h5v1H33zM78 40h10v-1h6v-1h7v3H78zM44 48h20v1H44z"/>
+  <path fill="#ffedb3" d="M81 16h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1h-6v-1h-2v-1h-1v-2h-1v-6h1v-2h1v-1h2z"/>
+  <path fill="#ffcaa0" d="M78 26h12v2h-1v1h-2v1h-6v-1h-2v-1h-1z"/>
+  <path fill="#8f67b1" d="M81 27h10v-1h7v1h3v1H81z"/>
+  <path fill="#efcbdb" d="M38 20h1v1h-1zM46 29h1v1h-1zM57 16h1v1h-1zM40 33h1v1h-1zM55 32h1v1h-1zM73 23h1v1h-1zM97 14h1v1h-1zM94 21h1v1h-1zM71 13h1v1h-1zM49 13h1v1h-1z"/>
+  <use href="#star" x="42" y="16"/><use href="#star" x="58" y="25"/><use href="#star" x="74" y="35"/>
+  <path fill="#82497e" d="M33 48h6v2h6v-2h6v4h6v-1h15v3h4v-8h8v2h7v-4h10v26H33z"/>
+  <path fill="#472b60" d="M33 55h4v-3h5v-2h5v4h8v-6h2v-2h3v-6h1v6h3v3h5v8h5v-6h5v-2h5v-1h5v5h6v-6h2v-3h4v26H33z"/>
+  <path fill="#ffb983" d="M39 54h1v2h-1zM44 52h1v2h-1zM57 49h1v2h-1zM61 49h1v2h-1zM76 53h1v2h-1zM80 51h1v2h-1zM98 49h1v2h-1z"/>
+  <path fill="#2b1d44" d="M62 7h5v64h-5zM30 33h73v3H30zM30 70h74v3H30z"/>
+  <path fill="#a66486" d="M65 9h1v24h-1zM65 36h1v34h-1zM33 33h68v1H33zM27 73h80v1H27z"/>
+  <path fill="#fec49d" d="M30 5h35v1H30zM30 6h1v27h-1zM33 33h15v1H33zM27 73h22v1H27z"/>
+  <path fill="#392548" d="M35 9h1v16h-1zM34 25h3v4h-3z"/>
+  <path fill="#f09c94" d="M35 25h1v3h-1z"/>
+  <use href="#star" x="15" y="26"/><use href="#star" x="116" y="15"/>
+  <path fill="#b486ce" d="M22 11h1v1h-1zM8 38h1v1H8zM119 39h1v1h-1zM111 24h1v1h-1zM7 17h1v1H7zM122 56h1v1h-1z"/>
+  <!-- Desk and drawers -->
+  <path fill="#201732" d="M6 87h116v4h3v10h-8v13h-7v-13H38v13H11v-13H3V91h3z"/>
+  <path fill="#533464" d="M13 100h23v13H13zM111 100h4v13h-4z"/>
+  <path fill="#a45b79" d="M13 102h21v4H13zM13 108h21v4H13zM111 102h1v11h-1z"/>
+  <path fill="#f49a87" d="M13 102h18v1H13zM13 108h17v1H13zM20 103h6v1h-6zM20 109h6v1h-6z"/>
+  <path fill="#cd777c" d="M7 88h114v4h3v5H4v-5h3z"/>
+  <path fill="#ffb28b" d="M4 95h120v2H4zM7 91h16v1H7zM28 89h59v1H28z"/>
+  <path fill="#713f69" d="M4 97h120v3H4zM9 89h22v2H9zM50 88h26v3H50zM86 89h32v3H86z"/>
+  <path fill="#ffdd9e" d="M4 96h33v1H4zM44 96h35v1H44z"/>
+  <!-- Screen, stand and keyboard -->
+  <path fill="#19132f" d="M25 51h2v-2h54v2h2v30h-2v2H59v4h6v4H43v-4h6v-4H27v-2h-2z"/>
+  <path fill="#6a548d" d="M26 51h55v29H26zM28 80h51v2H28zM50 83h8v5h6v2H44v-2h6z"/>
+  <path fill="#f3a5a2" d="M27 50h53v1H27zM26 51h1v26h-1zM50 84h2v4h-2zM44 88h13v1H44z"/>
+  <path fill="url(#glow)" d="M29 53h50v24H29z"/>
+  <path fill="#201933" d="M29 53h50v3H29zM34 56h1v21h-1zM27 78h54v1H27zM53 80h3v1h-3z"/>
+  <path fill="#eb93a0" d="M30 54h1v1h-1zM37 58h7v1h-7zM41 62h5v1h-5zM41 70h10v1H41zM37 74h3v1h-3zM27 51h11v1H27z"/>
+  <path fill="#ffd391" d="M32 54h1v1h-1zM46 58h8v1h-8zM53 62h5v1h-5zM43 66h9v1h-9zM48 68h9v1h-9zM68 71h5v1h-5zM76 80h2v1h-2z"/>
+  <path fill="#aa95d5" d="M31 58h1v1h-1zM31 60h1v1h-1zM31 62h1v1h-1zM31 64h1v1h-1zM31 66h1v1h-1zM31 68h1v1h-1zM31 70h1v1h-1zM31 72h1v1h-1zM31 74h1v1h-1zM39 60h12v1H39zM48 62h4v1h-4zM43 64h15v1H43zM43 68h3v1h-3zM39 72h4v1h-4zM65 56h1v21h-1zM68 59h6v1h-6zM68 61h8v1h-8zM68 63h3v1h-3zM68 73h1v1h-1z"/>
+  <path fill="#8fe0ce" d="M34 54h1v1h-1zM56 58h3v1h-3zM53 60h7v1h-7zM54 66h9v1h-9zM53 70h4v1h-4zM68 57h4v1h-4zM68 69h7v1h-7z"/>
+  <path fill="#291b3f" d="M37 90h33v2h2v4H35v-4h2zM76 91h6v1h2v3H74v-3h2z"/>
+  <use href="#keys" x="38" y="91"/><use href="#keys" x="37" y="93"/>
+  <path fill="#ffc19b" d="M47 94h13v1H47zM76 92h5v1h-5zM75 93h7v1h-7z"/>
+  <!-- PC and sleeping Siamese -->
+  <path fill="#1b1534" d="M86 50h27v2h2v38H86z"/>
+  <path fill="#95679b" d="M87 51h25v2H87zM87 53h4v35h-4z"/>
+  <path fill="#55386b" d="M92 53h21v35H92z"/>
+  <path fill="#2b2048" d="M94 55h17v31H94zM88 57h2v25h-2z"/>
+  <path fill="#ffc698" d="M88 52h24v1H88zM87 54h1v18h-1zM95 54h3v1h-3z"/>
+  <use href="#fan" x="102" y="63"/><use href="#fan" x="102" y="78"/>
+  <path fill="#2f1834" d="M78 42h1v-5h2v1h2v2h4v-2h2v-1h1v5h2v-2h3v-1h10v1h3v2h2v3h1v5H97v2h-8v2h-4v-3h-5v-2h-2z"/>
+  <!-- Cream coat, shaded along the belly -->
+  <path fill="#c59086" d="M79 43h1v-4h1v1h2v1h4v-1h2v3h4v-2h3v-1h8v1h3v2h2v3h1v3H96v2h-6v-1h-2v3h-2v-3h-5v-2h-2z"/>
+  <path fill="#f3d4b0" d="M90 43h4v-2h11v1h2v2h1v2H96v2h-4v1h-2z"/>
+  <path fill="#fff1d1" d="M96 40h8v1h2v1H95v1h-2v-2h3zM91 43h12v1h-8v1h-4z"/>
+  <!-- Dark ears, face mask and closed eyes -->
+  <path fill="#644052" d="M80 39h1v1h2v3h-3zM86 41h1v-1h2v3h-3z"/>
+  <path fill="#f8dfbe" d="M79 43h2v-1h2v-1h3v1h2v1h2v4h-1v1h-2v1h-6v-1h-2z"/>
+  <path fill="#ab776e" d="M80 44h2v-1h4v1h2v1h1v2h-2v2h-6v-2h-2v-2h1z"/>
+  <path fill="#714c51" d="M80 44h3v-1h2v1h3v3h-2v1h-4v-1h-2z"/>
+  <path fill="#342039" d="M80 45h3v1h-3zM85 45h3v1h-3zM83 47h2v1h-2z"/>
+  <!-- Paws and curled tail -->
+  <path fill="#6a4550" d="M86 50h2v3h-2zM90 49h3v2h-3zM96 46h11v-1h2v1h1v3H96z"/>
+  <path fill="#472d41" d="M86 52h2v1h-2zM90 50h2v1h-2zM96 47h3v1h10v1H96z"/>
+  <path fill="#996563" d="M99 46h8v1h-8z"/>
+  <!-- Glazed pot, leaves and coffee -->
+  <path fill="#221934" d="M9 73h16v6h-1v6h-2v4H12v-3h-2v-7H9z"/>
+  <path fill="#ac6281" d="M10 74h14v4H10zM11 79h12v6h-2v3h-8v-3h-2z"/>
+  <path fill="#ffb686" d="M10 74h12v2H10zM11 79h9v1h-9zM12 80h3v5h-3zM13 85h3v2h-3z"/>
+  <path fill="#302141" d="M16 73v-5h-6v-2H8v-2H6v-6h5v1h3v2h2v-5h-1v-6h2v-3h2v2h2v4h1v6h-2v4h3v-2h4v4h-2v3h-2v1h-4v4z"/>
+  <path fill="#437482" d="M16 51h1v-2h2v1h1v4h1v4h-2v5h-2v-7h-1zM7 59h4v1h2v2h2v2h1v3h-5v-2H9v-2H7zM19 66h2v-2h2v-2h3v3h-2v2h-2v1h-3zM17 65h1v8h-1z"/>
+  <path fill="#88c59c" d="M17 50h1v5h1v4h-1v-3h-1zM7 59h3v1H7zM10 60h2v2h-2zM12 62h2v2h-2zM22 64h2v1h-2zM24 62h2v1h-2z"/>
+  <path fill="#2f203e" d="M27 81h9v2h3v5h-3v2h-1v1h-7v-2h-1z"/>
+  <path fill="#ffca91" d="M28 82h7v6h-1v2h-5v-2h-1zM36 84h2v3h-2z"/>
+  <path fill="#9b5670" d="M29 82h5v1h-5zM33 84h2v4h-2zM36 85h1v1h-1z"/>
+</svg>

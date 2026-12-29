@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 36 41" width="72" height="82" shape-rendering="crispEdges">
+  <title>SquishDB</title>
+  <defs>
+    <g id="drive">
+      <path fill="#221735" d="M5 8h26v7h-2v2h-4v1H11v-1H7v-2H5z"/>
+      <path fill="#725096" d="M6 9h24v5h-2v2h-4v1H12v-1H8v-2H6z"/>
+      <path fill="#ae79b1" d="M8 11h15v5H12v-1H8z"/>
+      <path fill="#543569" d="M25 10h5v4h-2v1h-3z"/>
+      <path fill="#f69798" d="M7 10h4v4H8v-1H7zM11 12h3v3h-3z"/>
+      <path fill="#ffce91" d="M8 11h2v3H8z"/>
+      <path fill="#392750" d="M15 13h8v3h-8z"/>
+      <path fill="#ffe59e" d="M16 14h2v1h-2z"/>
+      <path fill="#ffa475" d="M19 14h1v1h-1zM21 14h1v1h-1z"/>
+    </g>
+  </defs>
+  <path fill="#241942" d="M8 30h20v1h4v1h-4v1H8v-1H4v-1h4z"/>
+  <use href="#drive" y="14"/>
+  <use href="#drive" y="7"/>
+  <use href="#drive"/>
+  <path fill="#221735" d="M5 7h2V5h4V4h14v1h4v2h2v3h-2v1h-4v1H11v-1H7v-1H5z"/>
+  <path fill="#ffaf7c" d="M6 8h2V6h4V5h12v1h4v2h2v1h-2v1h-4v1H12v-1H8V9H6z"/>
+  <path fill="#ffe5ab" d="M8 7h4V6h12v1h4v1h-4v1H12V8H8z"/>
+  <path fill="#fff5ce" d="M12 5h10v1H12zM8 6h4v1H8zM7 8h2v1H7z"/>
+  <path fill="#bf6578" d="M14 7h8v1h-8z"/>
+  <path fill="#ffbc77" d="M2 14h1v2h2v1H3v2H2v-2H0v-1h2zM32 1h1v2h2v1h-2v2h-1V4h-2V3h2z"/>
+  <path fill="#b08bdf" d="M4 3h1v1H4zM32 20h1v1h-1zM34 26h1v1h-1z"/>
+</svg>
